@@ -1,0 +1,16 @@
+# secrets and dependencies
+.env
+.env.*
+!.env.example
+node_modules/
+
+# build output
+client/dist/
+dist/
+
+# logs, OS and editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
+coverage/
